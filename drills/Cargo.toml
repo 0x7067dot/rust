@@ -1,0 +1,10 @@
+[package]
+name = "drills"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+# Keeps the drills separate from the workspace in the parent folder, because some
+# questions do not compile until you fix them.
+[workspace]
